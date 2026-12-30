@@ -26,3 +26,28 @@ After a few minutes, the app should deploy onto the devices which are in the acr
 Part 2 (Installing via the company portal):
 
 The company portal was also installed so that users could manually install allowed apps (installed using the same process as above). The main difference is that the app within company portal should be available for enrolled devices, rather than required. This will allow the app to display in the company portal. 
+
+<img width="1586" height="966" alt="Screenshot 2026-12-16 171946" src="https://github.com/user-attachments/assets/b717b019-0338-4dde-98bd-1bb9543b2db7" />
+
+The app will then show up in the company portal.
+
+<img width="787" height="682" alt="Screenshot 2026-12-16 170154" src="https://github.com/user-attachments/assets/3c2f3a36-b0c4-41e2-9f10-9b88696c52bd" />
+
+If there is any trouble with installing the app then a sync may need to be initiated from Intune for the device. 
+
+<img width="1630" height="647" alt="Screenshot 2026-12-16 171711" src="https://github.com/user-attachments/assets/8b6a9d8d-a160-40fe-94cf-20fd44608283" />
+
+<img width="1112" height="682" alt="Screenshot 2026-12-16 172618" src="https://github.com/user-attachments/assets/f4745c78-03b1-4481-93cc-6b4b7b6f9eee" />
+
+App configuration (Edge – Homepage and startup page):
+
+The first step will be to go to apps then Windows then click configuration. This is where a new config will be created.
+
+<img width="1365" height="782" alt="Screenshot 2026-12-11 105721" src="https://github.com/user-attachments/assets/9267f4fd-ae8c-4aaa-9df2-905d865b94c7" />
+
+<img width="1028" height="405" alt="Screenshot 2026-12-10 115244" src="https://github.com/user-attachments/assets/45410217-1776-4ac5-91b0-9af2ba085820" />
+
+<img width="1047" height="260" alt="Screenshot 2026-12-10 115519" src="https://github.com/user-attachments/assets/a577c40d-d65d-4f12-b755-937c5ab8c269" />
+
+
+
