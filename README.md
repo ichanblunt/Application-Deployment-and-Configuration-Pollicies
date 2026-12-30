@@ -4,3 +4,8 @@ In addition, I've also included app configurations for Microsoft Edge, to demons
 
 Part 1(deploying app to desktop):
 The first step would be to click on apps then Windows then create. 
+
+
+<img width="1097" height="843" alt="Screenshot 2026-12-11 105656" src="https://github.com/user-attachments/assets/0cc7224c-c5d8-4c6e-a24e-9ca95c0b3538" />
+
+<img width="1218" height="987" alt="Screenshot 2026-12-10 114954" src="https://github.com/user-attachments/assets/04e6fb2e-2f48-46fe-af6b-86fd3a491fe7" />
