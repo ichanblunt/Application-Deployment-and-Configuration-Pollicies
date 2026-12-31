@@ -43,11 +43,21 @@ App configuration (Edge – Homepage and startup page):
 
 The first step will be to go to apps then Windows then click configuration. This is where a new config will be created.
 
+
 <img width="1365" height="782" alt="Screenshot 2026-12-11 105721" src="https://github.com/user-attachments/assets/9267f4fd-ae8c-4aaa-9df2-905d865b94c7" />
 
-<img width="1028" height="405" alt="Screenshot 2026-12-10 115244" src="https://github.com/user-attachments/assets/45410217-1776-4ac5-91b0-9af2ba085820" />
+<img width="1100" height="872" alt="Screenshot 2026-12-11 110120" src="https://github.com/user-attachments/assets/31623a8b-4628-433b-aabb-538feded197f" />
 
-<img width="1047" height="260" alt="Screenshot 2026-12-10 115519" src="https://github.com/user-attachments/assets/a577c40d-d65d-4f12-b755-937c5ab8c269" />
+<img width="1592" height="802" alt="image" src="https://github.com/user-attachments/assets/ae94e0f4-d88f-4d3e-b936-17e533806082" />
 
+These specific settings must be selected from a list
 
+<img width="1067" height="961" alt="Screenshot 2026-12-11 112514" src="https://github.com/user-attachments/assets/ae35f684-a4fe-408d-8bc2-443b76de3471" />
 
+Once again, the group with the device must be included. 
+
+<img width="1467" height="702" alt="Screenshot 2026-12-11 113059" src="https://github.com/user-attachments/assets/57082b30-f0de-4464-b7b4-f7efd5620c25" />
+
+Now the user can then select google to startup instead of the default tab and google will appear when clicking the home button as well. This can be better for a business which wants their employees to easily find their daily work website. Below the default custom site shows google.com. The settings for my lab allow the user to make changes to the home buttons settings, but other settings could require the home website.
+
+<img width="1561" height="507" alt="Screenshot 2026-12-14 154710" src="https://github.com/user-attachments/assets/0941e0a8-9789-479b-a622-0b9e74845cd9" />
