@@ -60,4 +60,6 @@ Once again, the group with the device must be included.
 
 Now the user can then select google to startup instead of the default tab and google will appear when clicking the home button as well. This can be better for a business which wants their employees to easily find their daily work website. Below the default custom site shows google.com. The settings for my lab allow the user to make changes to the home buttons settings, but other settings could require the home website.
 
+<img width="1412" height="700" alt="Screenshot 2026-12-14 153441" src="https://github.com/user-attachments/assets/2c3bf120-5ee4-436c-90f0-15bd91668ac1" />
+
 <img width="1561" height="507" alt="Screenshot 2026-12-14 154710" src="https://github.com/user-attachments/assets/0941e0a8-9789-479b-a622-0b9e74845cd9" />
